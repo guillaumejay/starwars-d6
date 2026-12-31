@@ -1,0 +1,17 @@
+# Liste blanche : livres du commerce, OCR, images et sauvegardes restent hors du dépôt
+*
+!*/
+!.gitignore
+!README.md
+!build.sh
+!conversion.md
+!*.typ
+!livre/*.typ
+!docs/*.pdf
+!docs/index.html
+bak-d6/
+sauvegardes/
+md-*/
+images/
+.tokenade/
+!.gitattributes
