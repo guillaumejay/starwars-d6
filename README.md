@@ -12,3 +12,8 @@ Les illustrations ne sont pas distribuées : toujours compiler avec `--input ima
 ## Droits
 
 *Star Wars* est la propriété de Lucasfilm Ltd. *Z-Corps* est édité par Le 7e Cercle. *Star Wars, le jeu de rôle* a été édité par West End Games (VF Jeux Descartes). Ce projet n'est ni affilié à eux ni approuvé par eux, et ne remplace pas leurs livres. Sources détaillées dans le dernier chapitre des livres.
+
+## Licence
+
+© 2026 Guillaume Jay. La part originale de ce travail (rédaction, règles maison, mise en page) est sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr), texte complet dans `LICENSE`.
+La licence ne couvre ni les marques, ni les univers, ni les éléments repris des ouvrages cités ci-dessus.
