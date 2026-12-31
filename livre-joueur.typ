@@ -4,12 +4,12 @@
 
 #let version = "0.1"
 #let date-version = datetime(year: 2026, month: 11, day: 15)
-#set document(title: "Star Wars D6 : livre du joueur", author: "Conversion maison",
+#set document(title: nom-jeu + " : livre du joueur", author: "Conversion maison",
   description: "Version " + version, keywords: ("version " + version,), date: date-version)
 
 #couverture(
   "STAR WARS D6",
-  "Livre du joueur",
+  "Livre du joueur · édition Z",
   [Système Z-Corps (OpenD6) · Univers, Force et matériel de _Star Wars, le jeu de rôle_ (2#super[e] édition révisée) \
    Conversion maison, non officielle et non commerciale \
    *Version #version · 15 novembre 2026*],

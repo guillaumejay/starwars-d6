@@ -12,6 +12,7 @@
 #let zebre = rgb("#f4f7fb")
 
 #let titres = "Bahnschrift"
+#let nom-jeu = "Star Wars D6, édition Z"
 
 // Illustrations absentes du dépôt public (droits d'auteur) : compiler avec --input images=non
 #let avec-images = sys.inputs.at("images", default: "oui") == "oui"
@@ -34,7 +35,7 @@
     header: context {
       if counter(page).get().first() > 2 {
         set text(font: titres, size: 8pt, fill: bleu)
-        grid(columns: (1fr, 1fr), align(left)[STAR WARS D6], align(right, upper(_chapitre())))
+        grid(columns: (1fr, 1fr), align(left, upper(nom-jeu)), align(right, upper(_chapitre())))
         v(-4pt)
         line(length: 100%, stroke: 0.6pt + trait)
       }

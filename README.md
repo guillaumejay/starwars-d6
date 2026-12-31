@@ -1,4 +1,4 @@
-# Star Wars D6 : conversion maison Z-Corps / OpenD6
+# Star Wars D6, édition Z : conversion maison Z-Corps / OpenD6
 
 Adaptation amateur, **non officielle et non commerciale**, pour jouer dans l'univers de Star Wars avec le système de Z-Corps.
 

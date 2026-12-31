@@ -51,7 +51,7 @@
 
 #grid(columns: (auto, 1fr), column-gutter: 10pt, align: horizon,
   text(font: titres, size: 22pt, weight: "bold", fill: bleu)[STAR WARS D6],
-  [#text(font: titres, size: 10pt, fill: orange)[FEUILLE DE PERSONNAGE] \ #text(size: 7pt, fill: gray)[Système Z-Corps · univers Star Wars 2.5 · règles : livre Star Wars D6]])
+  [#text(font: titres, size: 10pt, fill: orange)[FEUILLE DE PERSONNAGE · ÉDITION Z] \ #text(size: 7pt, fill: gray)[Système Z-Corps · univers Star Wars 2.5 · règles : livre Star Wars D6]])
 #v(-2pt)
 #line(length: 100%, stroke: 2pt + gradient.linear(orange, dore, bleu))
 #v(2pt)

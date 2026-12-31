@@ -9,7 +9,7 @@
     paper: "a4",
     fill: creme,
     margin: (x: 1.2cm, top: 1.3cm, bottom: 1.2cm),
-    header: align(right, text(font: titres, fill: bleu, size: 8pt, weight: "bold")[STAR WARS D6 — #header]),
+    header: align(right, text(font: titres, fill: bleu, size: 8pt, weight: "bold")[STAR WARS D6, ÉDITION Z — #header]),
     footer: {
       set text(font: titres, fill: gray, size: 7.5pt)
       grid(columns: (1fr, auto), align(left, footer),

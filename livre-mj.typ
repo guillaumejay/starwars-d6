@@ -2,11 +2,11 @@
 // Compiler depuis ce dossier : typst compile livre-mj.typ
 #import "livre-style.typ": *
 
-#set document(title: "Star Wars D6 : livre du MJ", author: "Conversion maison")
+#set document(title: nom-jeu + " : livre du MJ", author: "Conversion maison")
 
 #couverture(
   "STAR WARS D6",
-  "Livre du meneur de jeu",
+  "Livre du meneur de jeu · édition Z",
   [Système Z-Corps (OpenD6) · Univers, Force et matériel de _Star Wars, le jeu de rôle_ (2#super[e] édition révisée) \
    Conversion maison, non officielle et non commerciale],
 )

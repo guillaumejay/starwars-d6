@@ -13,7 +13,7 @@
 // Volet : bandeau de titre sur toute la largeur
 #let volet(n, titre) = place(top, scope: "parent", float: true, clearance: 6pt, {
   grid(columns: (auto, 1fr, auto), column-gutter: 8pt, align: horizon,
-    text(font: titres, size: 15pt, weight: "bold", fill: bleu)[STAR WARS D6],
+    text(font: titres, size: 15pt, weight: "bold", fill: bleu)[#upper(nom-jeu)],
     text(font: titres, size: 12pt, weight: "bold", fill: orange, upper(titre)),
     text(font: titres, size: 8pt, fill: gray)[Écran du MJ · #n/4])
   v(-3pt)
